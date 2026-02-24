@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Formulaire Assurance</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <div class="brand">
+          <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1e6fb3" d="M12 2L2 7v7c0 5 4 9 10 9s10-4 10-9V7l-10-5z"></path></svg>
+          <div>
+            <h1>Formulaire Assurance</h1>
+            <p class="subtitle">Saisissez les informations du client et de la police</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="form-card">
+        <form id="insuranceForm" autocomplete="on">
+          <h2>Informations</h2>
+
+          <div class="steps">
+            <div class="step active" data-step="1">
+              <div class="step-title">Étape 1</div>
+              <div class="step-sub">Employé</div>
+            </div>
+            <div class="step" data-step="2">
+              <div class="step-title">Étape 2</div>
+              <div class="step-sub">Conjoints & Enfants</div>
+            </div>
+          </div>
+
+          <div class="carousel">
+            <div class="slides">
+              <div class="slide">
+                <div class="group-panel">
+            <div class="group-header">
+              <div class="group-badge">EMP</div>
+              <div>
+                <h3>Employé</h3>
+                <div class="group-sub">Détails et contact</div>
+              </div>
+            </div>
+            <div class="grid">
+              <label class="field">
+                <span>Nom (employé)</span>
+                <input type="text" name="nom" placeholder="Dupont" autocomplete="family-name" />
+              </label>
+              <label class="field">
+                <span>Prénom (employé)</span>
+                <input type="text" name="prenom" placeholder="Jean" autocomplete="given-name" />
+              </label>
+              <label class="field">
+                <span>Numéro personne charge</span>
+                <input type="text" name="numPersonneCharge" placeholder="" autocomplete="off" />
+              </label>
+              <label class="field">
+                <span>Situation familiale</span>
+                <select name="situationFamiliale" autocomplete="off">
+                  <option value="">-- Sélectionner --</option>
+                  <option value="Marié">Marié</option>
+                  <option value="Célibataire">Célibataire</option>
+                  <option value="Divorcé">Divorcé</option>
+                  <option value="Veuf">Veuf</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Ville d'affectation</span>
+                <input type="text" name="villeAffectation" autocomplete="address-level2" />
+              </label>
+              <label class="field">
+                <span>TEL</span>
+                <input type="tel" name="tel" placeholder="06 12 34 56 78" autocomplete="tel" />
+              </label>
+              <label class="field">
+                <span>Date Embauche</span>
+                <input type="date" name="dateEmbauche" autocomplete="off" />
+              </label>
+              <label class="field">
+                <span>RIB</span>
+                <input type="text" name="rib" autocomplete="off" />
+              </label>
+            </div>
+                </div>
+              </div>
+              <div class="slide">
+                <div id="secondGroup" class="second-panel hidden">
+                  <div id="dependentsContainer"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-nav">
+            <button type="button" id="prevBtn" class="secondary" disabled>Précédent</button>
+            <button type="button" id="nextBtn" class="primary">Suivant</button>
+          </div>
+        </form>
+      </section>
+
+      <footer class="page-footer">© 2026 Assurance — Prototype de formulaire</footer>
+    </main>
+
+    <script src="app.js"></script>
+    <script src="xlsx.full.min.js"></script>
+    <iframe name="hidden_iframe" style="display:none;"></iframe>
+  </body>
+</html>
