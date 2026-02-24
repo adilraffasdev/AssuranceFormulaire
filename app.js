@@ -146,7 +146,7 @@ form.addEventListener('submit', function(e){
   e.preventDefault();
   const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxKoqVt_Sn5sSAU8D8ld_UdCLrm2XenOr6qYgBo1ZSYb2BGvBXGELeguWAXmduefVQfIw/exec"; 
   const today = new Date().toISOString().split('T')[0];
-  const numeroAdhesion = "ADH-" + Date.now();
+  const numeroAdhesion = "";
 
   const sendRow = (data)=>{
     // Use fetch to send data reliably without race conditions
